@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- This makes the page fit mobile screens -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy 20th Birthday Dori 💖</title>
+
+    <style>
+
+        /* =========================
+           BASIC RESET
+        ========================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            min-height: 100vh;
+            width: 100%;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            padding: 30px 15px;
+
+            font-family: Arial, sans-serif;
+
+            background:
+                radial-gradient(
+                    circle at 20% 20%,
+                    #ffd5e7,
+                    transparent 35%
+                ),
+                radial-gradient(
+                    circle at 80% 80%,
+                    #d9c9ff,
+                    transparent 35%
+                ),
+                linear-gradient(
+                    135deg,
+                    #fff0f7,
+                    #eee7ff
+                );
+
+            overflow-x: hidden;
+        }
+
+
+        /* =========================
+           MAIN CARD
+        ========================= */
+
+        .card {
+
+            width: 100%;
+            max-width: 520px;
+
+            padding: clamp(25px, 5vw, 45px);
+
+            text-align: center;
+
+            background: rgba(255,255,255,0.75);
+
+            border: 1px solid rgba(255,255,255,0.9);
+
+            border-radius: 30px;
+
+            backdrop-filter: blur(15px);
+
+            box-shadow:
+                0 20px 60px rgba(80,40,100,0.18);
+
+            animation: appear 1s ease;
+        }
+
+
+        @keyframes appear {
+
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+
+        }
+
+
+        /* =========================
+           TOP TEXT
+        ========================= */
+
+        .small-text {
+
+            font-size: clamp(9px, 2vw, 12px);
+
+            letter-spacing: 3px;
+
+            color: #b04d80;
+
+            font-weight: bold;
+
+            margin-bottom: 25px;
+        }
+
+
+        /* =========================
+           PHOTO
+        ========================= */
+
+        .photo-wrapper {
+
+            width: clamp(130px, 30vw, 190px);
+            aspect-ratio: 1 / 1;
+
+            margin: auto;
+
+            padding: 6px;
+
+            border-radius: 50%;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #ff62a8,
+                    #9967e8,
+                    #ff9ecb
+                );
+
+            box-shadow:
+                0 10px 35px rgba(180,70,150,0.3);
+
+            animation: glow 3s infinite;
+        }
+
+
+        @keyframes glow {
+
+            50% {
+                box-shadow:
+                    0 10px 50px rgba(180,70,150,0.5);
+            }
+
+        }
+
+
+        .photo-wrapper img {
+
+            width: 100%;
+            height: 100%;
+
+            display: block;
+
+            object-fit: cover;
+
+            border-radius: 50%;
+
+            border: 5px solid white;
+        }
+
+
+        /* =========================
+           TITLE
+        ========================= */
+
+        h1 {
+
+            margin-top: 25px;
+
+            font-family: Georgia, serif;
+
+            font-size: clamp(30px, 6vw, 43px);
+
+            line-height: 1.2;
+
+            color: #a43c70;
+        }
+
+
+        .name {
+
+            margin-top: 6px;
+
+            font-size: clamp(40px, 10vw, 23px);
+
+            font-weight: 600;
+
+            color: #8a60c5;
+        }
+
+
+        /* =========================
+           AGE
+        ========================= */
+
+        .age {
+
+            margin: 5px 0;
+
+            font-family: Georgia, serif;
+
+            font-size: clamp(55px, 12vw, 75px);
+
+            font-weight: bold;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #ff579f,
+                    #855ddd
+                );
+
+            -webkit-background-clip: text;
+
+            -webkit-text-fill-color: transparent;
+        }
+
+
+        .turning {
+
+            font-size: clamp(9px, 2vw, 12px);
+
+            letter-spacing: 2px;
+
+            color: #8d7a8e;
+        }
+
+
+        /* =========================
+           MESSAGE
+        ========================= */
+
+        .message {
+
+            width: 100%;
+            max-width: 430px;
+
+            margin: 25px auto;
+
+            font-size: clamp(14px, 2.5vw, 16px);
+
+            line-height: 1.8;
+
+            color: #665568;
+        }
+
+
+        .message strong {
+
+            color: #a33e72;
+        }
+
+
+        /* =========================
+           DECORATIONS
+        ========================= */
+
+        .decorations {
+
+            font-size: clamp(20px, 5vw, 28px);
+
+            letter-spacing: 8px;
+
+            margin: 20px 0;
+        }
+
+
+        /* =========================
+           BUTTON
+        ========================= */
+
+        button {
+
+            width: auto;
+
+            max-width: 100%;
+
+            padding: 14px 28px;
+
+            border: none;
+
+            border-radius: 30px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #e75491,
+                    #9363dc
+                );
+
+            color: white;
+
+            font-size: 15px;
+
+            font-weight: bold;
+
+            cursor: pointer;
+
+            box-shadow:
+                0 10px 25px rgba(180,80,150,0.25);
+
+            transition: 0.3s;
+        }
+
+
+        button:hover {
+
+            transform: translateY(-3px) scale(1.04);
+
+        }
+
+
+        /* =========================
+           SURPRISE
+        ========================= */
+
+        #surprise {
+
+            display: none;
+
+            margin-top: 25px;
+
+            padding: 20px;
+
+            border-radius: 20px;
+
+            background: rgba(255,220,238,0.65);
+
+            color: #8d3e68;
+
+            font-size: clamp(13px, 2.5vw, 15px);
+
+            line-height: 1.7;
+
+            animation: surprise 0.7s ease;
+        }
+
+
+        @keyframes surprise {
+
+            from {
+                opacity: 0;
+                transform: scale(.8);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        .footer {
+
+            margin-top: 25px;
+
+            font-size: 11px;
+
+            color: #9c8c9d;
+        }
+
+
+        /* =========================
+           FLOATING HEARTS
+        ========================= */
+
+        .heart {
+
+            position: fixed;
+
+            bottom: -30px;
+
+            font-size: 20px;
+
+            pointer-events: none;
+
+            animation: floatUp 6s linear infinite;
+
+            opacity: .6;
+        }
+
+
+        @keyframes floatUp {
+
+            0% {
+                transform:
+                    translateY(0)
+                    rotate(0deg);
+
+                opacity: 0;
+            }
+
+            20% {
+                opacity: .7;
+            }
+
+            100% {
+                transform:
+                    translateY(-110vh)
+                    rotate(360deg);
+
+                opacity: 0;
+            }
+
+        }
+
+
+        /* =========================
+           MOBILE
+        ========================= */
+
+        @media (max-width: 600px) {
+
+            body {
+
+                padding: 15px;
+
+                align-items: center;
+            }
+
+
+            .card {
+
+                border-radius: 25px;
+
+                padding:
+                    28px
+                    18px;
+            }
+
+
+            .small-text {
+
+                letter-spacing: 2px;
+
+                margin-bottom: 20px;
+            }
+
+
+            .message {
+
+                line-height: 1.7;
+
+                margin: 20px auto;
+            }
+
+
+            button {
+
+                width: 90%;
+
+                max-width: 280px;
+            }
+
+        }
+
+
+        /* =========================
+           VERY SMALL PHONES
+        ========================= */
+
+        @media (max-width: 360px) {
+
+            body {
+                padding: 10px;
+            }
+
+
+            .card {
+
+                padding: 22px 15px;
+
+                border-radius: 22px;
+            }
+
+
+            .photo-wrapper {
+
+                width: 125px;
+            }
+
+
+            h1 {
+
+                font-size: 28px;
+            }
+
+
+            .message {
+
+                font-size: 13px;
+            }
+
+
+            .decorations {
+
+                letter-spacing: 4px;
+            }
+
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+    <!-- Floating decorations -->
+
+    <div class="heart" style="left:8%; animation-delay:0s;">💗</div>
+
+    <div class="heart" style="left:25%; animation-delay:2s;">✨</div>
+
+    <div class="heart" style="left:45%; animation-delay:4s;">💕</div>
+
+    <div class="heart" style="left:70%; animation-delay:1s;">🌸</div>
+
+    <div class="heart" style="left:90%; animation-delay:3s;">💖</div>
+
+
+    <!-- =========================
+         BIRTHDAY CARD
+    ========================= -->
+
+    <div class="card">
+
+
+        <div class="small-text">
+            A SPECIAL DAY FOR SOMEONE SPECIAL ✨
+        </div>
+
+
+        <!-- DORI PHOTO -->
+
+        <div class="photo-wrapper">
+
+            <img
+                src="dori.jpg"
+                alt="Dori">
+
+        </div>
+
+
+        <h1>
+            Happy Birthday 🎂
+        </h1>
+
+
+        <div class="name">
+            Dori 💕
+        </div>
+
+
+        <div class="age">
+            20
+        </div>
+
+
+        <div class="turning">
+            A BEAUTIFUL NEW CHAPTER ✨
+        </div>
+
+
+        <!-- MESSAGE -->
+
+        <p class="message">
+
+            Nee life lo ee new chapter chala happiness, success,
+beautiful memories tho nindipovali ani korukuntunna. ✨
+
+            <br><br>
+
+            Nuvvu anukunnavi anni achieve cheyyali,
+nee dreams anni nijam avvali,
+and always ilage happy ga smile chesthu undali. 🌸
+
+            <br><br>
+
+            Keep smiling, keep dreaming,
+            and never forget how special you are. 💖
+
+        </p>
+
+
+        <div class="decorations">
+            🎂 🎉🎊🎁
+        </div>
+
+
+        <button onclick="showSurprise()">
+            Open Your Surprise 🎁
+        </button>
+
+
+        <div id="surprise">
+
+            <div style="font-size:35px;">
+                💖
+            </div>
+
+            <strong>
+                One little wish for you...
+            </strong>
+
+            <p style="margin-top:10px;">
+
+                Life lo em jarigina, don't forget that
+you always have your brother beside you. 🤝
+
+            </p>
+
+            <p style="margin-top:12px;">
+
+                Happy 20th Birthday, Dori! 🌸✨
+
+            </p>
+
+        </div>
+
+
+        
+
+
+    </div>
+
+
+    <script>
+
+        function showSurprise() {
+
+            const surprise =
+                document.getElementById("surprise");
+
+            surprise.style.display = "block";
+
+
+            /* Extra floating hearts */
+
+            const emojis = [
+                "💖",
+                "💕",
+                "✨",
+                "🌸",
+                "💗"
+            ];
+
+
+            for (let i = 0; i < 25; i++) {
+
+                const heart =
+                    document.createElement("div");
+
+                heart.className = "heart";
+
+                heart.innerHTML =
+                    emojis[
+                        Math.floor(
+                            Math.random() *
+                            emojis.length
+                        )
+                    ];
+
+
+                heart.style.left =
+                    Math.random() * 100 + "vw";
+
+
+                heart.style.animationDuration =
+                    Math.random() * 3 + 3 + "s";
+
+
+                document.body.appendChild(heart);
+
+
+                setTimeout(() => {
+
+                    heart.remove();
+
+                }, 6000);
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
